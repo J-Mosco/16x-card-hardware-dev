@@ -1,0 +1,49 @@
+{
+  "name": "16x card",
+  "what": "Starting point for making your own plug-in card for the open source robot controller.",
+  "highlights": [
+    [
+      "16",
+      "",
+      "signal lines"
+    ],
+    [
+      "1",
+      "",
+      "microcontroller"
+    ]
+  ],
+  "specs": {
+    "Size": "85 × 100 mm",
+    "Layers": "4",
+    "Supply": "24 V, 5 V, 3.3 V",
+    "Free area": "For your own circuit",
+    "MCU": "STM32F411"
+  },
+  "guide": [
+    {
+      "title": "Card connector",
+      "text": "Plugs into the backplane. Brings in power, 16 signal lines, and a serial link to the microcontroller.",
+      "sheets": [
+        "FPGA Connector"
+      ],
+      "main": [
+        "J1"
+      ]
+    },
+    {
+      "title": "Microcontroller",
+      "text": "Talks to the controller over the serial link. Most of its pins are free for your own circuit.",
+      "sheets": [
+        "MCU"
+      ],
+      "main": [
+        "U1",
+        "X1"
+      ]
+    }
+  ],
+  "prices_checked": "2026-12-30",
+  "repo": "https://github.com/J-Mosco/16x-card-hardware-dev",
+  "view": "https://j-mosco.github.io/16x-card-hardware-dev/"
+}
