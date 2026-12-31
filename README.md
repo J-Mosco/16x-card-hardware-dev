@@ -8,7 +8,7 @@ Starting point for making your own plug-in card for the [open source robot contr
 
 | | |
 |---|---|
-| Status | Routed. This version has not been built yet |
+| Status | **Do not order yet.** The schematic is under review and is newer than the board file. The board needs *Update PCB from Schematic* and some new routing |
 | Size | 85 × 100 mm, 4 layers |
 | Parts | 43, $15.52 |
 
@@ -18,7 +18,7 @@ Starting point for making your own plug-in card for the [open source robot contr
 - `kicad/`: the design. Open `16x Card Module.kicad_pro` in KiCad 10.
 - `board.json`: the text in the 3D view
 
-**[outputs](outputs)**: what comes out
+**[outputs](outputs)**: what comes out. These files are older than the schematic and will be rebuilt when it is finished.
 - `gerbers.zip`: for a PCB factory
 - `bom.csv`: parts list.
 - `assembly/`: for having a factory solder the parts on
